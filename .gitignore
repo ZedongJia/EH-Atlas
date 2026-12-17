@@ -1,0 +1,30 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+.env
+.env.*
+playwright-report/
+test-results/
+# Keep survey inputs and local databases out of the public tree.
+*.pkl
+*.npz
+*.mmdb
+*.pcap
+*.pcapng
+*.tsv
+*.csv
+*.parquet
+private/
+*.zip
+
+# Build products and local previews
+/dist/
+/docs/
+/preview.png
+/snapshots/*
+!/snapshots/????-??-??/
+/snapshots/*/*
+!/snapshots/*/summary.json
+!/snapshots/*/networks.json
